@@ -1,16 +1,24 @@
 ## Hi there 👋
+# Hey there! 👋
 
-<!--
-**JumanaHasin21/JumanaHasin21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Hasin**, a Computer Science with AI student interested in building technology that solves real-world problems.
 
-Here are some ideas to get you started:
+I'm exploring **AI, Machine Learning, Data Analytics, and Product Development** through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I Work On
+- Building practical software applications
+- Exploring AI and Machine Learning
+- Working with data and finding useful insights
+- Developing ideas into functional projects
+
+### My Tech Stack
+- **Languages:** Python, Java
+- **Web Development:** HTML, CSS, Flask
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code
+
+### What I'm Exploring
+I'm currently improving my development skills, learning new technologies, and working on projects that combine problem-solving with practical applications.
+
+### Featured Projects
+Check out my repositories to see what I've been building!
