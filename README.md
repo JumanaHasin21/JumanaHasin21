@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hey there! 👋
 
 I'm **Hasin**, a Computer Science with AI student interested in building technology that solves real-world problems.
